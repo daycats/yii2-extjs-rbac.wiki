@@ -2,8 +2,8 @@
 ------------
 > 更多示例正在添加中...
 
-* [编写一个Hello World](example/hello-world/hello-world.md)
-* [自定义命名空间](example/custom-namespace/custom-namespace.md)
+* [编写一个Hello World](example/hello-world/hello-world)
+* [自定义命名空间](example/custom-namespace/custom-namespace)
 
 **正在编写**
 * 目录结构说明
